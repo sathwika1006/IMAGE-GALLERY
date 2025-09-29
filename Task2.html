@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Peach Image Gallery</title>
+  <link rel="stylesheet" href="Task2.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="upload-section">
+    <div class="upload-box" id="uploadBox">
+      <i class="fa-solid fa-cloud-arrow-up icon"></i>
+      <p>Drag & Drop or Click to Add Images</p>
+      <input type="file" id="fileInput" accept="image/*" multiple hidden>
+      <button id="openBtn">Upload</button>
+    </div>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery" id="gallery"></div>
+  
+  <div class="modal" id="modal">
+    <img id="modalImg" src="" alt="">
+    <div class="modal-toolbar">
+      <i class="fa-solid fa-crop" id="cropBtn" title="Crop"></i>
+      <i class="fa-solid fa-rotate-right" id="rotateBtn" title="Rotate"></i>
+      <i class="fa-solid fa-magnifying-glass-plus" id="zoomInBtn" title="Zoom In"></i>
+      <i class="fa-solid fa-magnifying-glass-minus" id="zoomOutBtn" title="Zoom Out"></i>
+      <i class="fa-solid fa-share-nodes" id="shareBtn" title="Share"></i>
+      <i class="fa-solid fa-xmark" id="closeBtn" title="Close"></i>
+    </div>
+
+    <div class="modal-share" id="modalShare" style="display:none;">
+      <i class="fa-brands fa-whatsapp" id="whatsappShare" title="Share via WhatsApp"></i>
+      <i class="fa-solid fa-envelope" id="emailShare" title="Share via Email"></i>
+    </div>
+  </div>
+
+  <script src="Task2.js"></script>
+</body>
+</html>
